@@ -1,0 +1,25 @@
+opcion = int (input ("Introduzca un número de ACL IPv4: "))
+
+if (1 <= opcion <= 99):
+
+print("El número introducido corresponde a una ACL IPV4 ESTANDAR")
+
+ if  (1300 <= opcion <= 1999):
+
+print("El número introducido corresponde a una ACL IPV4 ESTANDAR")
+
+if (100 <= opcion <= 199):
+
+print("El número introducido corresponde a una ACL IPV4 EXTENDIDA")
+
+if (2000 <= opcion <= 2699):
+
+print("El número introducido corresponde a una ACL IPV4 EXTENDIDA")
+
+if (200 <= opcion <= 1299):
+
+print("El número no corresponde a una lista de acceso")
+
+Lf (2700 <= opcion):
+
+print("El número no corresponde a una lista de acceso")
